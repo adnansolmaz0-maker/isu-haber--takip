@@ -345,7 +345,9 @@
   "zaman": 1795726466.3890407
  },
  "https://www.yenigolcuk.com": {
-  "rss": [],
-  "zaman": 0
+  "rss": [
+   "https://www.yenigolcuk.com/rss.xml"
+  ],
+  "zaman": 1795885192.3691008
  }
 }
