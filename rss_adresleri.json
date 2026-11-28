@@ -118,11 +118,8 @@
   "zaman": 1795726448.503891
  },
  "https://www.haberkaramursel.net": {
-  "rss": [
-   "https://www.haberkaramursel.net/feed",
-   "https://www.haberkaramursel.net/comments/feed"
-  ],
-  "zaman": 1795726448.5200062
+  "rss": [],
+  "zaman": 0
  },
  "https://www.haberpi.com": {
   "rss": [
