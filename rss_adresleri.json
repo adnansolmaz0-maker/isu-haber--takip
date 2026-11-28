@@ -90,20 +90,16 @@
   "zaman": 1795726447.2772126
  },
  "https://www.golcukvizyongazetesi.com": {
-  "rss": [
-   "https://golcukvizyongazetesi.com/rss"
-  ],
-  "zaman": 1795726447.0852509
+  "rss": [],
+  "zaman": 0
  },
  "https://www.golgegazetesi.com": {
   "rss": [],
   "zaman": 1795899421.1907597
  },
  "https://www.guncelkocaeli.com": {
-  "rss": [
-   "https://www.guncel-kocaeli.com/rss"
-  ],
-  "zaman": 1795726448.7811198
+  "rss": [],
+  "zaman": 0
  },
  "https://www.gundemkocaeli.com.tr": {
   "rss": [
