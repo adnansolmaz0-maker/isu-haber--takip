@@ -252,8 +252,10 @@
   "zaman": 1795812970.5454075
  },
  "https://www.kocaelizirve.com": {
-  "rss": [],
-  "zaman": 0
+  "rss": [
+   "https://www.kocaelizirve.com/rss.xml"
+  ],
+  "zaman": 1795884996.4235947
  },
  "https://www.korfezmanset.com": {
   "rss": [
