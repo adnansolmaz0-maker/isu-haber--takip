@@ -57,8 +57,11 @@
   "zaman": 1795899399.7467833
  },
  "https://www.gazetemkocaeli.com": {
-  "rss": [],
-  "zaman": 0
+  "rss": [
+   "https://kocaeligazetem.com/feed",
+   "https://kocaeligazetem.com/comments/feed"
+  ],
+  "zaman": 1795911594.0351913
  },
  "https://www.gazeteulus.com": {
   "rss": [],
